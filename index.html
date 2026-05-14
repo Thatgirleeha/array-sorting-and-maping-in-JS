@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arrays and mapping in JS</title>
+    </head>
+    <body>
+        <h2>JS in sorting</h2>
+        <p id="result"></p>
+        <button onclick ="sortArray()">Sort</button>
+        <p id="result1"></p>
+        <p id="result2"></p>
+        <script>
+            //create an array
+            points=[10,40,89,54,72,45];
+            //create a function -sort the array
+            function sortArray(){
+                //ascending
+                var asc=[...points].sort(function(a,b){
+                    return a-b;
+                });
+                //descending
+               var dsc=[...points].sort(function(a,b){
+                    return b-a;
+               });
+               document.getElementById("result").innerHTML="Original Array"+points;
+               document.getElementById("result1").innerHTML="Ascending"+asc;
+               document.getElementById("result2").innerHTML="Descending"+dsc;
+            }
+            
+            
+        </script>
+    </body>
+</html>
